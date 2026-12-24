@@ -1,0 +1,9 @@
+@font-face{font-family:Jost;src:url(jost_regular.ttf);font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(bodoni_medium.ttf);font-display:swap}
+:root{--ink:#121212;--wall:#f5f2ee;--red:#b4161b;--quiet:#5b5753;--line:#bdb8b1}
+@media(prefers-color-scheme:dark){:root{--ink:#f1ede7;--wall:#171614;--red:#ff8e78;--quiet:#afa9a1;--line:#4a4743}}
+*{box-sizing:border-box}body{margin:0;background:var(--wall);color:var(--ink);font:19px/1.55 Jost,Futura,"Century Gothic",sans-serif}
+main{max-width:44rem;margin:0 auto;padding:3rem 1.5rem 5rem}h1,h2{font-family:"Bodoni Moda","Bodoni 72",Didot,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.08}
+h1{font-size:clamp(2.7rem,9vw,4.6rem);margin:0 0 1rem}h2{font-size:1.8rem;margin:3rem 0 .6rem}p{margin:.6rem 0}a{color:var(--red)}
+.shelf{display:block;width:100%;height:auto;margin:2.5rem 0 0}ul{list-style:none;padding:0;margin:0}li{padding:.7rem 0;border-bottom:1px solid var(--line)}
+footer{margin-top:4rem;color:var(--quiet);font-size:1rem}
